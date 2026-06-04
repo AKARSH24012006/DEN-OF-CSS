@@ -1,0 +1,20 @@
+.container {
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2,50px);
+    gap: 6px;
+}
+
+.item{
+    background: #EEEDFE;
+    border-radius: 6px;
+    /* makes corners round */
+    padding: 10px;
+    /* space inside the box */
+    display: flex;
+    /* helps in positioning text */
+    justify-content: center;
+    /* Centers content horizontally */
+    align-items: center;
+    /* Centers content vertically. */
+}
